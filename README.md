@@ -37,6 +37,26 @@ Extract the archive before installing. The SIS installer is required; the dictio
 
 **Important:** If installed, the dictionary must be on drive `D:`, regardless of where the application is installed. Create the folder if necessary and keep the card inserted while using the dictionary.
 
+## Screenshots
+
+### Psion Series 7 – Gameplay
+
+The main game board, player tile racks, scores, timers and game controls.
+
+![LexEpoc gameplay on the Psion Series 7](screenshots/series-7-gameplay.jpg)
+
+### Psion Series 5mx – Gameplay and hints
+
+The compact Series 5mx layout, showing the game board, player information, tile rack and hint display.
+
+![LexEpoc gameplay on the Psion Series 5mx](screenshots/series-5mx-gameplay.jpg)
+
+### Psion Series 7 – Move history
+
+Review previous moves, including individual words and their scores.
+
+![LexEpoc move history on the Psion Series 7](screenshots/series-7-move-history.jpg)
+
 ## Project status
 
 Version 1.0 is in preparation. This repository is intended for distribution packages and release information, rather than development source code.
