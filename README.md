@@ -14,28 +14,28 @@ LexEpoc is a word game for EPOC Release 5, designed for the Psion Series 5, 5mx 
 The distribution archive contains:
 
 - `LEXEPOC.SIS` — application installer
-- `LEXEPOC.DIC` — dictionary required to play
+- `LEXEPOC.DIC` — dictionary required to look-up word definitions (optional, but recommended)
 - `README.TXT` — device-specific installation instructions
 
-Extract the archive before installing. Both the SIS installer and the dictionary are required.
+Extract the archive before installing. The SIS installer is required; the dictionary is optional but recommended.
 
 ### Series 5 and 5mx
 
 1. Insert a CompactFlash card with sufficient free space.
-2. Transfer `LEXEPOC.SIS` and `LEXEPOC.DIC` to the Psion.
+2. Transfer `LEXEPOC.SIS` and, if desired, `LEXEPOC.DIC` to the Psion.
 3. Open the SIS file and install LexEpoc on drive `D:`.
-4. Copy the dictionary to `D:\System\Apps\LexEpoc\LEXEPOC.DIC`.
+4. If installing the dictionary, copy it to `D:\System\Apps\LexEpoc\LEXEPOC.DIC`.
 5. Start LexEpoc from the Extras bar.
 
 ### Series 7
 
 1. Insert a CompactFlash card with sufficient free space.
-2. Transfer `LEXEPOC.SIS` and `LEXEPOC.DIC` to the Psion.
+2. Transfer `LEXEPOC.SIS` and, if desired, `LEXEPOC.DIC` to the Psion.
 3. Open the SIS file and install LexEpoc on drive `C:`.
-4. Copy the dictionary to `D:\System\Apps\LexEpoc\LEXEPOC.DIC` on the CompactFlash card.
+4. If installing the dictionary, copy it to `D:\System\Apps\LexEpoc\LEXEPOC.DIC` on the CompactFlash card.
 5. Start LexEpoc from the Extras bar.
 
-**Important:** On both devices the dictionary must be on drive `D:`, regardless of where the application is installed. Create the folder if necessary and keep the card inserted while playing.
+**Important:** If installed, the dictionary must be on drive `D:`, regardless of where the application is installed. Create the folder if necessary and keep the card inserted while using the dictionary.
 
 ## Project status
 
