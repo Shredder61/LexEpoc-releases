@@ -32,7 +32,7 @@ Extract the archive before installing. The SIS installer is required; the dictio
 1. Insert a CompactFlash card with sufficient free space.
 2. Transfer `LEXEPOC.SIS` and, if desired, `LEXEPOC.DIC` to the Psion.
 3. Open the SIS file and install LexEpoc on drive `C:`.
-4. If installing the dictionary, copy it to `D:\System\Apps\LexEpoc\LEXEPOC.DIC` on the CompactFlash card.
+4. If installing the dictionary, create `D:\System\Apps\LexEpoc\` on the CompactFlash card and copy `LEXEPOC.DIC` to the folder. This will take a while to copy over, so please be patient.
 5. Start LexEpoc from the Extras bar.
 
 **Important:** If installed, the dictionary must be on drive `D:`, regardless of where the application is installed. Create the folder if necessary and keep the card inserted while using the dictionary.
