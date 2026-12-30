@@ -47,6 +47,28 @@ LEXD version 1: 68-byte header, followed by 16-byte records (one length byte and
 
 LEXI version 1: 192-byte header with a descriptor for each length, followed by little-endian 32-bit positional bitmaps. The header records the matching LEXD CRC32, record size, word count and block size.
 
+## LEXEPOC.DIC — Word Explorer definitions
+
+`LEXEPOC.DIC` is a separate, optional definition database used by LexEpoc's Word Explorer. It is not the playable-word dictionary and is not required by these Python scripts.
+
+| File | Purpose |
+| --- | --- |
+| `.LEXD` | Playable words used for word validation and search. |
+| `.LEXI` | Bitmap index that accelerates searches against the matching LEXD file. |
+| `.DIC` | Word definitions used by Word Explorer. |
+
+The release installation location for the definition database is:
+
+```text
+D:\System\Apps\LexEpoc\LEXEPOC.DIC
+```
+
+The DIC file must be on the CompactFlash card (drive D:), even if the application itself is installed on another drive.
+
+**Binary format status:** The internal DIC header, record layout, encoding and lookup/indexing scheme have not been verified from the source code or a binary sample. Do not assume that it is plain text, CSV, or compatible with the LEXD or LEXI formats. The builders in this directory cannot create or convert DIC files.
+
+A future DIC builder would first require inspection of the existing reader and database, plus a suitably licensed word-and-definition source. Until then, use the definition database supplied with the official release.
+
 ## Installation and limitations
 
 These tools only produce the word data and search indexes. The release SIS normally supplies its own playable dictionary data. The production index filename is `english.lexi`; use the exact matching LEXD and follow the application version's packaging and installation requirements before deployment. This repository does not yet provide a verified procedure for replacing the installed playable dictionary with custom files.
