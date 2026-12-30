@@ -37,6 +37,10 @@ Extract the archive before installing. The SIS installer is required; the dictio
 
 **Important:** If installed, the dictionary must be on drive `D:`, regardless of where the application is installed. Create the folder if necessary and keep the card inserted while using the dictionary.
 
+## Dictionary builder tools
+
+The repository includes [Python dictionary builder scripts and instructions](tools/dictionary-builder/README.md) for creating custom playable-word dictionaries and search indexes from ASCII word lists. These do not create the separate Word Explorer definition database or provide native support for additional alphabets.
+
 ## Screenshots
 
 ### Psion Series 7 – Gameplay
