@@ -27,13 +27,12 @@ From the repository root, on Windows:
 
 ```powershell
 py tools/dictionary-builder/build_epoc_dictionary.py words.txt output/english.lexd
-py tools/dictionary-builder/build_epoc_bitmap_index.py output/english.lexd output/english-32.lexi --block-records 32
-py tools/dictionary-builder/build_epoc_bitmap_index.py output/english.lexd output/english-64.lexi --block-records 64
+py tools/dictionary-builder/build_epoc_bitmap_index.py output/english.lexd output/english.lexi --block-records 64
 ```
 
 On macOS or Linux use `python3` in place of `py`.
 
-The first script prints the input and output SHA-256 hashes, word count, counts by length, and file size. The second validates the LEXD structure and prints the index size and LEXD CRC32. Rebuild **both** indexes whenever the LEXD changes. Keep the matching LEXD and LEXI together; do not mix files from different builds.
+The first script prints the input and output SHA-256 hashes, word count, counts by length, and file size. The second validates the LEXD structure and prints the index size and LEXD CRC32. Rebuild the index whenever the LEXD changes. Keep the matching LEXD and LEXI together; do not mix files from different builds. The current LexEpoc production configuration uses 64 records per block; 32 is supported by the script for experimentation but is not required for release dictionaries.
 
 To inspect the command options:
 
@@ -50,6 +49,6 @@ LEXI version 1: 192-byte header with a descriptor for each length, followed by l
 
 ## Installation and limitations
 
-These tools only produce the word data and search indexes. The release SIS normally supplies its own playable dictionary data; this repository does not yet provide a supported method for replacing that installed data with custom files. Do not assume that copying the generated files to the Psion will activate them. Confirm the application version, expected file names, paths and packaging requirements before deployment.
+These tools only produce the word data and search indexes. The release SIS normally supplies its own playable dictionary data. The production index filename is `english.lexi`; use the exact matching LEXD and follow the application version's packaging and installation requirements before deployment. This repository does not yet provide a verified procedure for replacing the installed playable dictionary with custom files.
 
 The separate `LEXEPOC.DIC` on CompactFlash supplies Word Explorer definitions. These scripts do not build it. Custom-language gameplay also requires compatible tiles, scoring, encoding and application support; a word list alone does not provide those changes.
